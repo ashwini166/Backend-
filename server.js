@@ -1,3 +1,4 @@
+require("dotenv").config();
 const dotenv = require("dotenv");
 const connectDB = require("./config/db");
 const app = require("./app");
